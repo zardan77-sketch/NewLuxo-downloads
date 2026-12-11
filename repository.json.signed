@@ -1,4 +1,4 @@
-GvxbtltwxerhQZcrIt53cqq2UlPNTLoft9SO+RQAsXJ+jl5UdGAb1Ui3KkcX9YYHPsPeW4Wh5R9/wQD//bqBYikHiKv+Z+gn9BbjWHNIoaQKi5TthORFMIBrdD7fnojF+eddTlrVHy8gkNrqxeVI++Qjg8wYD1LkyNEAvMIf27ahnvA38++T5Q6vILV0mJUt8UqEz6bmCplMzVPLW+b7vb4OhM8mTJBqN2/XojauNDBVd8TSSlywK7Ln+DjgDpZ8pw0izyfK0z7ZxTvQ78fSnKU1C2wewZ4+ToHksu8bwjaaHOR9chgx0fhjwewnCd/cIqEpWiwBzPR0dbq0VqY0/WNLob3GpqSgRulPvYC1l1MHA7WFU5C41ysl6DZYyLLalMf5C43kYtpiZXom5vnesUm+3P9kVeO9ZjrJKBG1c0QyMUrHma6JA8a3bRh8EYc3QQBq3t8xY/3A/d8aYx/G14zIOpL/MO8plZpGmywbQtKgkcSis1Hfp4ah4/qHB+yj
+eCv4sjS+c7SNnp0UGLjQYsml8ZCPgjslBDQVZtol9g7efcNxeOZNN02NnxPqM4+iN7kuZVIQQTU7lBhyZ/U7EQtYaXV8GdkihoPVzWVWESutXDoY4m064l5djGL77r2oJBOkIOgqp3PqXYDAiBmXrUXf+bXSp5+t5+53A3CEfosoCycITpt253HmCH6Y8CBuqSAR2V6QLrLx4LtkUXFGabWon9/5Z4YbuBDYUofZN32SjVzOfR3ywn5ItXyU06nyG2qJjeRlpFNYrPRxPQz8piaxs+BwlOHo1UGmC1LnVvpTH+BNsZHP08ReJZv1ATilhUzOCcdC/MraJZxy+YREYQA1CEHgQyLUN6VlClQaWqPlVSvF0+LOjOG8n5xT16VAYCFShfDf70ZI73+PAyHZePAZUtxy/kXhhb3gOWpmI70B+AUuWnLYsgLQz3nY87ZBMVamOnkVO3eIF50wTmVP6lS1PiQ8v5oBsnbu1iZPmj4n0dI0oHwHBITNxV7viOEZ
 {
   "schemaVersion": 1,
   "repository": {
@@ -8,7 +8,7 @@ GvxbtltwxerhQZcrIt53cqq2UlPNTLoft9SO+RQAsXJ+jl5UdGAb1Ui3KkcX9YYHPsPeW4Wh5R9/wQD/
     "homepage": "https://github.com/zardan77-sketch/NewLuxo-downloads",
     "description": "Opt-in Tizen 5.5 preview releases"
   },
-  "generatedAt": "2026-12-11T17:20:24Z",
+  "generatedAt": "2026-12-11T17:27:47Z",
   "providers": [
     {
       "id": "newluxo-tizen55",
@@ -17,19 +17,19 @@ GvxbtltwxerhQZcrIt53cqq2UlPNTLoft9SO+RQAsXJ+jl5UdGAb1Ui3KkcX9YYHPsPeW4Wh5R9/wQD/
       "displayName": "NewLuxo",
       "take": 1,
       "ok": true,
-      "latestTag": "v5.0.2-preview-tizen55",
+      "latestTag": "v5.0.3-preview-tizen55",
       "releases": [
         {
-          "tag_name": "v5.0.2-preview-tizen55",
-          "name": "NewLuxo 5.0.2",
-          "published_at": "2026-12-11T17:20:24Z",
+          "tag_name": "v5.0.3-preview-tizen55",
+          "name": "NewLuxo 5.0.3",
+          "published_at": "2026-12-11T17:27:47Z",
           "assets": [
             {
               "name": "NewLuxo-tizen55.tpk",
-              "browser_download_url": "https://github.com/zardan77-sketch/NewLuxo-downloads/releases/download/v5.0.2-preview-tizen55/NewLuxo-5.0.2-preview-tizen55.tpk",
-              "size": 7397903,
-              "digest": "sha256:cda0d7577c6ad7e0ba246399aec700047b669dbb16dcddec871c3a397a736474",
-              "package_version": "5.0.2",
+              "browser_download_url": "https://github.com/zardan77-sketch/NewLuxo-downloads/releases/download/v5.0.3-preview-tizen55/NewLuxo-5.0.3-preview-tizen55.tpk",
+              "size": 7406821,
+              "digest": "sha256:024d1418cbcc6b8d28cb67af68bba81ec3945a215aad0f561a778f66a5c47b97",
+              "package_version": "5.0.3",
               "app_id": "org.networkai.autonomous",
               "package_id": "org.networkai.autonomous",
               "required_version": "5.5"
