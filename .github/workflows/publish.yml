@@ -1,0 +1,45 @@
+name: Publish signed NewLuxo catalog
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: newluxo-catalog
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Verify and sign newest compatible published package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CATALOG_KEY: ${{ secrets.NEWLUXO_CATALOG_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$CATALOG_KEY" ]; then
+            echo "::error::Publisher signing secret has not been configured."
+            exit 1
+          fi
+          umask 077
+          key="$(mktemp)"
+          trap 'rm -f "$key"' EXIT
+          printf '%s\n' "$CATALOG_KEY" > "$key"
+          unset CATALOG_KEY
+          python3 publish.py --key "$key"
+      - name: Commit only public signed metadata
+        run: |
+          git config user.name "NewLuxo Publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add repository.json repository.json.signed repository.pem
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh signed NewLuxo catalog"
+            git push origin HEAD:main
+          fi
