@@ -7,7 +7,7 @@
     "homepage": "https://github.com/zardan77-sketch/NewLuxo-downloads",
     "description": "Opt-in Tizen 5.5 preview releases"
   },
-  "generatedAt": "2026-12-11T12:43:12Z",
+  "generatedAt": "2026-12-11T13:04:24Z",
   "providers": [
     {
       "id": "newluxo-tizen55",
@@ -21,7 +21,7 @@
         {
           "tag_name": "v2.2.4-preview-tizen55",
           "name": "NewLuxo 2.2.4",
-          "published_at": "2026-12-11T12:43:12Z",
+          "published_at": "2026-12-11T13:04:24Z",
           "assets": [
             {
               "name": "NewLuxo-tizen55.tpk",
