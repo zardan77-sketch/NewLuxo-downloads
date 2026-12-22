@@ -1,4 +1,4 @@
-ZvetLHQJDnKNC/54NH10xtyEiQ2Aa5c4RbbYZr7uwsz3lqvF2VKv+js2PL0zXtEL9PDpC66FcCV6/1QZZHcC/UHvP/+wYKcB3Q1e9+iAllZJUxofH2y23MN6eysi+sBeBFox7EYqZ2fEaqNCP2+ZvvUu7lByOGCno7HiGhWsBVOugr0d1/IhmGns6oU0cHO1bWUxg9Zrznbx6Pk4uOMhIxa8lwY9DlxSwO5R/6aK0ukxHvO/0akIQnkniGqMBPgyiwgkMcps8h2c3VOUVWUW26U4VUnfUndMfQyQU9jBkP6k/l2YUUP9s8tND/lL6jjcwlBnE1NNsgVf4xqXc4XlfW8GaO4bp2aegq176xhiJ9CreKX167Jkh7H/d4YmYfNHDwz7Gao136WAxvu4OARWxVoCJSNghaZ9ZPE1prDs1SVCwPrAUjeuL64vFHUuY57U3Fgwh11y8Y6C5zr2Lsc5XgTBMMvRpGl/poOy73sxFQsAgI5bPbSkIsUMQquaeEs2
+dVyH9hP+wYNzLoqIGJ/Nc7GP8yLScSOccRNlDPZD5jP2NlP163WBqlvU99oj30HqEdpSkbt+pIftZZT0z8K0lL2A424V5ULAVgMz56K5Dl8nfULerMgc+7GsCL+JignE9TX6PErQ9OR4eGfHaXWOzG4g3VfcoHAgXBR3BTbytFe77P+MAqQexkZkeBd/XKMQfE0GfmWXIrBdZyLendySLzOtHGsKDJsXfxMgVapAEe+AZOI4IOmniVC1H1TGY3vCJJwmyxd0JQw9rZsXheOS4rehu5FC4rw5vyGl6h0ZUgmL3OfwjV/Ac7Habsi8H6Wa+yMvdK9TOlcsE3yg19empVoxHx2mOQgBkxuctYbybdWiBMjkLo5gC059PQywbCrwDflJkEXyi0y/Q17aJUpwGGlKGAgWhryywzAr4RH9esFmqTAOirfDzxKihOLPJASYCGAMwdZAnOapbfTczaFmzW4ubrOELGUOtn1lWfo/vUUI6kekJG6s22AtZ3DPMNKc
 {
   "schemaVersion": 1,
   "repository": {
@@ -8,7 +8,7 @@ ZvetLHQJDnKNC/54NH10xtyEiQ2Aa5c4RbbYZr7uwsz3lqvF2VKv+js2PL0zXtEL9PDpC66FcCV6/1QZ
     "homepage": "https://github.com/zardan77-sketch/NewLuxo-downloads",
     "description": "Opt-in Tizen 5.5 preview releases"
   },
-  "generatedAt": "2026-12-21T10:33:47Z",
+  "generatedAt": "2026-12-22T10:12:58Z",
   "providers": [
     {
       "id": "newluxo-tizen55",
@@ -22,7 +22,7 @@ ZvetLHQJDnKNC/54NH10xtyEiQ2Aa5c4RbbYZr7uwsz3lqvF2VKv+js2PL0zXtEL9PDpC66FcCV6/1QZ
         {
           "tag_name": "v10.0.6-preview-tizen55",
           "name": "NewLuxo 10.0.6",
-          "published_at": "2026-12-21T10:33:47Z",
+          "published_at": "2026-12-22T10:12:58Z",
           "assets": [
             {
               "name": "NewLuxo-tizen55.tpk",
